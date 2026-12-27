@@ -9,22 +9,22 @@ Portfolio: [iagoabdala.com/en](https://iagoabdala.com/en) | LinkedIn: [linkedin.
 <table>
   <tr>
     <td width="33%" valign="top">
-      <img src="assets/schmidt.png" alt="Schmidt equal-area net in SVG" width="100%" /><br />
-      <strong><code>rede-de-schmidt</code></strong><br />
+      <a href="https://github.com/IagoAbdala/rede-de-schmidt"><img src="assets/schmidt.png" alt="Schmidt equal-area net in SVG" width="100%" /></a><br />
+      <a href="https://github.com/IagoAbdala/rede-de-schmidt"><strong><code>rede-de-schmidt</code></strong></a><br />
       Equal-area projection of two planes and the line where they meet, exported as SVG. Pure Python, accepts custom planes via CLI.<br />
-      <a href="https://iagoabdala.com/?painel=schmidt#minas">Live demo</a>
+      <a href="https://github.com/IagoAbdala/rede-de-schmidt">Code</a> · <a href="https://iagoabdala.com/?painel=schmidt#minas">Live demo</a>
     </td>
     <td width="33%" valign="top">
-      <img src="assets/aquifero.png" alt="Aquifer drawdown finite element mesh" width="100%" /><br />
-      <strong><code>aquifero-laplace-mef</code></strong><br />
+      <a href="https://github.com/IagoAbdala/aquifero-laplace-mef"><img src="assets/aquifero.png" alt="Aquifer drawdown finite element mesh" width="100%" /></a><br />
+      <a href="https://github.com/IagoAbdala/aquifero-laplace-mef"><strong><code>aquifero-laplace-mef</code></strong></a><br />
       2D Laplace equation solved with triangular finite elements and conjugate gradients, checked against the exact analytical solution (0.00015 m max error).<br />
-      <a href="https://iagoabdala.com/#minas">Live demo</a>
+      <a href="https://github.com/IagoAbdala/aquifero-laplace-mef">Code</a> · <a href="https://iagoabdala.com/#minas">Live demo</a>
     </td>
     <td width="33%" valign="top">
-      <img src="assets/estudio.png" alt="2D science animation studio" width="100%" /><br />
-      <strong><code>estudio-2d</code></strong><br />
+      <a href="https://github.com/IagoAbdala/estudio-2d"><img src="assets/estudio.png" alt="2D science animation studio" width="100%" /></a><br />
+      <a href="https://github.com/IagoAbdala/estudio-2d"><strong><code>estudio-2d</code></strong></a><br />
       Short 1080x1920 science animations drawn offline with Canvas 2D, headless Chrome, FFmpeg, and licensed audio mixing.<br />
-      <a href="https://iagoabdala.com">Portfolio</a>
+      <a href="https://github.com/IagoAbdala/estudio-2d">Code</a> · <a href="https://iagoabdala.com">Portfolio</a>
     </td>
   </tr>
 </table>
