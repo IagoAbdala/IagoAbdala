@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Iago Abdala Gomides — Mining and Environmental Engineering">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0e1217"/>
+      <stop offset="100%" stop-color="#171d24"/>
+    </linearGradient>
+    <linearGradient id="copper" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e5a66c"/>
+      <stop offset="100%" stop-color="#b77744"/>
+    </linearGradient>
+    <clipPath id="card-clip">
+      <rect x="0" y="0" width="1200" height="280" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <rect width="1200" height="280" fill="url(#bg)"/>
+
+    <!-- Subtle engineering grid -->
+    <g stroke="#252d36" stroke-width="1" opacity="0.6">
+      <line x1="0" y1="56" x2="1200" y2="56"/>
+      <line x1="0" y1="112" x2="1200" y2="112"/>
+      <line x1="0" y1="168" x2="1200" y2="168"/>
+      <line x1="0" y1="224" x2="1200" y2="224"/>
+      <line x1="840" y1="0" x2="840" y2="280"/>
+      <line x1="960" y1="0" x2="960" y2="280"/>
+      <line x1="1080" y1="0" x2="1080" y2="280"/>
+    </g>
+
+    <!-- Geometric Schmidt net / open-pit contour motif on right -->
+    <g transform="translate(1015, 140)">
+      <circle r="118" fill="none" stroke="#2d3640" stroke-width="1.4"/>
+      <circle r="86" fill="none" stroke="#2d3640" stroke-width="1" stroke-dasharray="4 4"/>
+      <circle r="52" fill="none" stroke="#2d3640" stroke-width="1"/>
+      <line x1="-118" y1="0" x2="118" y2="0" stroke="#2d3640" stroke-width="1"/>
+      <line x1="0" y1="-118" x2="0" y2="118" stroke="#2d3640" stroke-width="1"/>
+      <!-- Great circle arc P (copper) -->
+      <path d="M 59 -102 Q 95 20 -59 102" fill="none" stroke="#e5a66c" stroke-width="2.4" stroke-linecap="round"/>
+      <!-- Great circle arc Q (slate blue) -->
+      <path d="M -102 -59 Q 30 -20 102 59" fill="none" stroke="#60a5fa" stroke-width="2.2" stroke-linecap="round" opacity="0.9"/>
+      <!-- Intersection point -->
+      <circle cx="47.2" cy="11.1" r="5" fill="#f1efe6" stroke="#0e1217" stroke-width="2"/>
+      <circle cx="0" cy="0" r="2.5" fill="#e5a66c"/>
+    </g>
+
+    <!-- Left copper accent bar -->
+    <rect x="0" y="0" width="6" height="280" fill="url(#copper)"/>
+
+    <!-- Typography -->
+    <text x="56" y="68" fill="#e5a66c" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="700" letter-spacing="2.2">MARABÁ, PA · BRAZIL · UNIFESSPA</text>
+    <text x="56" y="132" fill="#f1efe6" font-family="'Segoe UI', Arial, sans-serif" font-size="50" font-weight="700" letter-spacing="-0.8">Iago Abdala Gomides</text>
+    <text x="56" y="172" fill="#c2c7be" font-family="'Segoe UI', Arial, sans-serif" font-size="21">Mining &amp; Environmental Engineering · Python, Node.js &amp; Interactive Simulations</text>
+
+    <!-- Bottom pills -->
+    <g transform="translate(56, 206)" font-family="Consolas, 'Courier New', monospace" font-size="14">
+      <rect x="0" y="0" width="170" height="34" rx="6" fill="#1e2630" stroke="#e5a66c" stroke-width="1"/>
+      <text x="85" y="22" fill="#f1efe6" text-anchor="middle">iagoabdala.com</text>
+
+      <rect x="184" y="0" width="136" height="34" rx="6" fill="#1b222b" stroke="#36414f" stroke-width="1"/>
+      <text x="252" y="22" fill="#c2c7be" text-anchor="middle">Python · FEM</text>
+
+      <rect x="334" y="0" width="184" height="34" rx="6" fill="#1b222b" stroke="#36414f" stroke-width="1"/>
+      <text x="426" y="22" fill="#c2c7be" text-anchor="middle">Node.js · Canvas 2D</text>
+
+      <rect x="532" y="0" width="176" height="34" rx="6" fill="#1b222b" stroke="#36414f" stroke-width="1"/>
+      <text x="620" y="22" fill="#c2c7be" text-anchor="middle">Power BI · AutoCAD</text>
+    </g>
+  </g>
+</svg>
